@@ -6,6 +6,8 @@
 /* ===== CSS Variables ===== */
 :root {
   --primary-color: #2563eb;
+  /* Praise: Using CSS variables for your color palette is a great professional practice! */
+  /* Feedback: To make the code even more maintainable, consider adding a variable for your main font-family or common spacing units. */
   --primary-hover: #1d4ed8;
   --text-dark: #1f2937;
   --text-muted: #6b7280;
@@ -261,7 +263,8 @@ section {
   display: flex;
   flex-direction: column;
 }
-
+/* Praise: The hover animation on the project cards provides excellent visual feedback. */
+/* Feedback: You could consider adding a "will-change: transform;" property here to hint to the browser to optimize for smoother animation on lower-end devices. */
 .project-card:hover {
   box-shadow: var(--shadow-md);
   transform: translateY(-4px);
